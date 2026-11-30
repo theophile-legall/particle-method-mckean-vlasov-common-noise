@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*_log.txt
+data/prairie_grass/raw/janicke_prairie.txt
